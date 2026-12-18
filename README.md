@@ -7,8 +7,8 @@ It contains the original scanner exports and their corresponding preprocessed po
 
 | Sample | Original scan | Points | Preprocessed point cloud | Points |
 | --- | --- | ---: | --- | ---: |
-| 2 | [raw_data2.ply](raw_data2.ply) | 731,207 | [data2.ply](data2.ply) | 53,658 |
-| 3 | [raw_data3.ply](raw_data3.ply) | 722,915 | [data3.ply](data3.ply) | 53,435 |
+| 2 | `raw_data2.ply` | 731,207 | `data2.ply` | 53,658 |
+| 3 | `raw_data3.ply` | 722,915 | `data3.ply` | 53,435 |
 
 **Original scans.** The `raw_data2.ply` and `raw_data3.ply` files are original Revopoint scanner exports and include the reference ball. 
 
